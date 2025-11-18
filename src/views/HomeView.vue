@@ -26,7 +26,7 @@ export default class HomeView extends Vue {
 
   protected mounted() {
     console.log('HomeView mounted');
-    
+    console.log('testsetestsetest cherry');
     // if(this.userInfo.loginYn === 'Y' && this.userInfo.loginYn !== null) {
     //   this.mainHeader.setLoginYn();
     // }
